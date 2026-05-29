@@ -1,0 +1,112 @@
+/* Gothic Animations and Effects */
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(139, 0, 0, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(139, 0, 0, 0.6);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 1s ease-out;
+}
+
+.animate-slide-up {
+  animation: slide-up 0.6s ease-out;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--black-absolute);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--blood-red);
+  border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--crimson-red);
+}
+
+/* Text Selection */
+::selection {
+  background: var(--blood-red);
+  color: var(--ghost-white);
+}
+
+::-moz-selection {
+  background: var(--blood-red);
+  color: var(--ghost-white);
+}
+
+/* Glow Text Effect */
+.text-glow {
+  text-shadow: 0 0 10px rgba(139, 0, 0, 0.5),
+               0 0 20px rgba(139, 0, 0, 0.3),
+               0 0 30px rgba(139, 0, 0, 0.2);
+}
+
+/* Box Glow Effect */
+.box-glow {
+  box-shadow: 0 0 20px rgba(139, 0, 0, 0.3),
+              0 0 40px rgba(139, 0, 0, 0.2);
+}
+
+/* Hover Lift Effect */
+.hover-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(139, 0, 0, 0.4);
+}
